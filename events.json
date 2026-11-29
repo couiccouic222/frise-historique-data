@@ -2175,6 +2175,42 @@
       ]
     },
     {
+      "id": "naissance-catherine-ii-1729",
+      "name": "Naissance de Sophie d'Anhalt-Zerbst, future Catherine II",
+      "start": "1729-05-02",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Née à Stettin (Poméranie) d'un prince allemand mineur, Sophie Frédérique Augusta épouse en 1745 le grand-duc Pierre, héritier du trône de Russie, se convertit à l'orthodoxie et devient Catherine.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "Russie",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-est"
+        }
+      ]
+    },
+    {
+      "id": "avenement-catherine-ii-1762",
+      "name": "Catherine II impératrice de Russie",
+      "start": "1762-07-09",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Princesse allemande sans droit au trône, Catherine renverse son époux Pierre III après six mois de règne, avec l'appui de la garde ; l'ex-tsar meurt assassiné huit jours plus tard. Débute le règne de « Catherine la Grande » (1762-1796), symbole du despotisme éclairé.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "Russie",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-est"
+        }
+      ]
+    },
+    {
       "id": "guerre-sept-ans-1756",
       "name": "Guerre de Sept Ans",
       "start": "1756",
@@ -2189,6 +2225,24 @@
         {
           "continent": "Europe",
           "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "premier-partage-pologne-1772",
+      "name": "Premier partage de la Pologne",
+      "start": "1772",
+      "end": null,
+      "type": "Événement",
+      "category": "Guerre",
+      "description": "Russie, Prusse et Autriche amputent la Pologne-Lituanie d'un tiers de son territoire et de la moitié de sa population. Suivis de deux autres partages (1793, 1795), ils effacent l'État polonais — la grande affaire du règne de Catherine II.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Russie",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-est"
         }
       ]
     },
@@ -2223,6 +2277,42 @@
         {
           "continent": "Amériques",
           "culture": "ameriques"
+        }
+      ]
+    },
+    {
+      "id": "annexion-crimee-1783",
+      "name": "Annexion de la Crimée par la Russie",
+      "start": "1783",
+      "end": null,
+      "type": "Événement",
+      "category": "Guerre",
+      "description": "Après sa victoire sur l'Empire ottoman, Catherine II annexe le khanat de Crimée : la Russie obtient un accès direct à la mer Noire et fonde Sébastopol, base de sa future flotte (mai-juin 1783).",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Russie",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-est"
+        }
+      ]
+    },
+    {
+      "id": "mort-catherine-ii-1796",
+      "name": "Mort de Catherine II",
+      "start": "1796-11-17",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "L'impératrice meurt à Tsarskoïe Selo après 34 ans de règne. Avec son favori Potemkine, elle a étendu l'Empire de la mer Noire à la Pologne, colonisé la Nouvelle-Russie et liquidé en 1775 le dernier État cosaque libre (Zaporogues).",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Russie",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-est"
         }
       ]
     },
