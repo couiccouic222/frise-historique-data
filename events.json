@@ -1913,6 +1913,24 @@
       ]
     },
     {
+      "id": "naissance-francois-ier-1494",
+      "name": "Naissance de François d'Angoulême, futur François Ier",
+      "start": "1494-09-12",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Né à Cognac, cousin du roi Louis XII, François d'Angoulême devient l'héritier présomptif de la couronne et monte sur le trône à la mort de Louis XII, le 1er janvier 1515.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
       "id": "naissance-jean-calvin-1509",
       "name": "Naissance de Jean Calvin",
       "start": "1509-07-10",
@@ -1923,6 +1941,24 @@
       "priority": 2,
       "country": "France",
       "fromVibe": true,
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "bataille-marignan-1515",
+      "name": "Bataille de Marignan",
+      "start": "1515-09-13",
+      "end": null,
+      "type": "Événement",
+      "category": "Guerre",
+      "description": "Les 13 et 14 septembre 1515, le jeune roi François Ier, aidé des Vénitiens, écrase les Suisses à Marignan et reprend le Milanais. Une des batailles les plus meurtrières de la Renaissance ; elle donne au roi sa légende de chevalier.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "France",
       "levels": [
         {
           "continent": "Europe",
@@ -1943,6 +1979,24 @@
         {
           "continent": "Europe",
           "culture": "europe-centrale"
+        }
+      ]
+    },
+    {
+      "id": "bataille-pavie-1525",
+      "name": "Bataille de Pavie : François Ier capturé",
+      "start": "1525-02-24",
+      "end": null,
+      "type": "Événement",
+      "category": "Guerre",
+      "description": "Devant Pavie, l'armée française est anéantie par les Impériaux de Charles Quint ; François Ier, blessé, est fait prisonnier et emprisonné à Madrid. Il n'obtient sa libération (1526) qu'en abandonnant la Bourgogne et en livrant ses fils comme otages.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
         }
       ]
     },
@@ -1991,6 +2045,24 @@
       "priority": 2,
       "country": "Suisse",
       "fromVibe": true,
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "mort-francois-ier-1547",
+      "name": "Mort de François Ier",
+      "start": "1547-03-31",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Le roi meurt au château de Rambouillet. Bâtisseur (Chambord, Fontainebleau, le Louvre), mécène de Léonard de Vinci et des lettres (Collège de France, 1530), il a fait de la France une grande puissance et de la Renaissance un art royal, mais laisse les finances exsangues et un royaume troublé par la Réforme.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "France",
       "levels": [
         {
           "continent": "Europe",
