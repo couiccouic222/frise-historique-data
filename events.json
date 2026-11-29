@@ -1674,11 +1674,65 @@
       ]
     },
     {
+      "id": "charlemagne-roi-francs-768",
+      "name": "Charlemagne roi des Francs",
+      "start": "768",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "À la mort de Pépin le Bref (9 octobre 768), Charles — futur Charlemagne — partage le royaume franc avec son frère Carloman ; seul maître à la mort de celui-ci (771), il règne sur un royaume qui s'étend de l'Aquitaine à la Thuringe.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "bataille-roncevaux-778",
+      "name": "Bataille de Roncevaux",
+      "start": "778",
+      "end": null,
+      "type": "Événement",
+      "category": "Guerre",
+      "description": "Le 15 août 778, l'arrière-garde de Charlemagne, dont le comte Roland, est anéantie dans les Pyrénées par des Vascons au retour de l'expédition d'Espagne contre l'émirat de Cordoue. L'épisode inspire la Chanson de Roland, chef-d'œuvre de l'épopée médiévale.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
       "id": "couronnement-charlemagne-800",
       "name": "Couronnement de Charlemagne, empereur d'Occident",
       "type": "Événement",
       "category": "Politique",
       "description": "Couronné à Rome par le pape Léon III, Charlemagne restaure un empire chrétien en Occident et favorise la « renaissance carolingienne ».",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "mort-charlemagne-814",
+      "name": "Mort de Charlemagne",
+      "start": "814",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Charles le Grand meurt le 28 janvier 814 à Aix-la-Chapelle, à environ 66 ans. Empereur couronné par le pape en 800, il a unifié la plus grande part de l'Occident chrétien ; son empire, partagé en 843 à Verdun, fonde la matrice de la France et de l'Allemagne.",
       "priority": 1,
       "fromVibe": true,
       "country": "France",
