@@ -2299,24 +2299,6 @@
       ]
     },
     {
-      "id": "mort-catherine-ii-1796",
-      "name": "Mort de Catherine II",
-      "start": "1796-11-17",
-      "end": null,
-      "type": "Événement",
-      "category": "Politique",
-      "description": "L'impératrice meurt à Tsarskoïe Selo après 34 ans de règne. Avec son favori Potemkine, elle a étendu l'Empire de la mer Noire à la Pologne, colonisé la Nouvelle-Russie et liquidé en 1775 le dernier État cosaque libre (Zaporogues).",
-      "priority": 2,
-      "fromVibe": true,
-      "country": "Russie",
-      "levels": [
-        {
-          "continent": "Europe",
-          "culture": "europe-est"
-        }
-      ]
-    },
-    {
       "id": "etats-generaux-1789",
       "name": "Réunion des États généraux",
       "start": "1789-05-05",
@@ -2799,6 +2781,24 @@
         {
           "continent": "Europe",
           "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "mort-catherine-ii-1796",
+      "name": "Mort de Catherine II",
+      "start": "1796-11-17",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "L'impératrice meurt à Tsarskoïe Selo après 34 ans de règne. Avec son favori Potemkine, elle a étendu l'Empire de la mer Noire à la Pologne, colonisé la Nouvelle-Russie et liquidé en 1775 le dernier État cosaque libre (Zaporogues).",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Russie",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-est"
         }
       ]
     },
