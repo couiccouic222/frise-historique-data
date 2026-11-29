@@ -2139,6 +2139,78 @@
       ]
     },
     {
+      "id": "avenement-louis-xv-1715",
+      "name": "Avènement de Louis XV, début de la Régence",
+      "start": "1715-09-01",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "À la mort de Louis XIV, son arrière-petit-fils monte sur le trône à cinq ans : Philippe d'Orléans gouverne en régence (1715-1723), déplaçant le pouvoir de Versailles à Paris et expérimentant la polysynodie.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "krach-mississippi-1720",
+      "name": "Krach du système de Law",
+      "start": "1720",
+      "end": null,
+      "type": "Événement",
+      "category": "Économie",
+      "description": "La bulle spéculative de la Compagnie d'Occident de John Law, fondée sur le papier-monnaie et la Louisiane, éclate : banqueroute royale, ruine de milliers d'épargnants, haine durable de la France pour la banque.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "guerre-sept-ans-1756",
+      "name": "Guerre de Sept Ans",
+      "start": "1756",
+      "end": "1763",
+      "type": "Événement",
+      "category": "Guerre",
+      "description": "Première guerre mondiale, opposant la France et l'Autriche à la Prusse et à l'Angleterre, sur tous les continents. Le traité de Paris (1763) est un désastre : la France perd le Canada, la Louisiane et l'Inde au profit de la Grande-Bretagne.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "mort-louis-xv-1774",
+      "name": "Mort de Louis XV",
+      "start": "1774-05-10",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "« Le Bien-Aimé » meurt de variole à Versailles après 59 ans de règne. On lui attribue l'apocryphe « Après moi, le déluge » : défaites, dettes et impôts légués ont miné le prestige de la monarchie, que son petit-fils Louis XVI ne relèvera pas.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
       "id": "independance-usa-1776",
       "name": "Déclaration d'indépendance des États-Unis",
       "type": "Événement",
