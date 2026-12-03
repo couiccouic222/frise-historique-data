@@ -3001,6 +3001,24 @@
       ]
     },
     {
+      "id": "naissance-victor-schoelcher-1804",
+      "name": "Naissance de Victor Schœlcher",
+      "start": "1804-07-22",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Né à Paris, fils d'un fabricant de faïence alsacien, Victor Schœlcher se passionne pour les colonies et l'esclavage après un voyage aux Antilles et en Amérique, devenant l'un des plus ardents abolitionnistes.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
       "id": "trafalgar-1805",
       "name": "Bataille de Trafalgar",
       "start": "1805-10-21",
@@ -4145,6 +4163,24 @@
       "priority": 2,
       "country": "France",
       "fromVibe": true,
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "mort-victor-schoelcher-1893",
+      "name": "Mort de Victor Schœlcher",
+      "start": "1893-12-25",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Élu député puis sénateur inamovible, Schœlcher consacre sa vie à la défense des libertés et des colonies. Panthéonisé en 1949 avec Félix Eboué, premier Noir à y entrer, il repose aujourd'hui auprès de Victor Hugo.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "France",
       "levels": [
         {
           "continent": "Europe",
