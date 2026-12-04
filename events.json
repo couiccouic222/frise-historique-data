@@ -4305,6 +4305,24 @@
       "fromVibe": true
     },
     {
+      "id": "naissance-jimmy-carter-1924",
+      "name": "Naissance de Jimmy Carter",
+      "start": "1924-10-01",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "James Earl Carter Jr naît à Plains, en Géorgie. Fils de cultivateur, diplômé de l'académie navale d'Annapolis, il reprend la ferme familiale avant d'entrer en politique comme sénateur de Géorgie (1963-1967) puis gouverneur (1971-1975).",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "États-Unis",
+      "levels": [
+        {
+          "continent": "Amériques",
+          "culture": "ameriques"
+        }
+      ]
+    },
+    {
       "id": "retour-haile-selassie-1941",
       "name": "Restauration de Haïlé Sélassié sur le trône",
       "start": "1941-05-05",
@@ -4412,6 +4430,60 @@
       "fromVibe": true
     },
     {
+      "id": "presidence-jimmy-carter-1977",
+      "name": "Jimmy Carter 39e président des États-Unis",
+      "start": "1977-01-20",
+      "end": "1981-01-20",
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Élu en 1976 contre Gerald Ford sur une promesse de gouvernement honnête après le Watergate, il rétablit les relations diplomatiques avec la Chine (1979) et restitue le canal de Panama, mais peine face à la stagflation et à la crise énergétique.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "États-Unis",
+      "levels": [
+        {
+          "continent": "Amériques",
+          "culture": "ameriques"
+        }
+      ]
+    },
+    {
+      "id": "accords-camp-david-1978",
+      "name": "Accords de Camp David",
+      "start": "1978-09-17",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Sous l'égide de Carter, l'Égypte d'Anouar el-Sadate et Israël de Menahem Begin signent à Camp David un cadre de paix : l'Égypte récupère le Sinaï et reconnaît Israël, ouvrant la voie aux accords de 1979 — le grand succès diplomatique de sa présidence.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "États-Unis",
+      "levels": [
+        {
+          "continent": "Amériques",
+          "culture": "ameriques"
+        }
+      ]
+    },
+    {
+      "id": "crise-otages-iran-1979",
+      "name": "Prise d'otages à l'ambassade des États-Unis à Téhéran",
+      "start": "1979-11-04",
+      "end": null,
+      "type": "Événement",
+      "category": "Guerre",
+      "description": "Après la révolution iranienne, 52 diplomates américains sont retenus 444 jours à Téhéran. L'échec de l'opération de sauvetage Eagle Claw (avril 1980) pèse lourdement sur la réélection de Carter, battu par Ronald Reagan en novembre 1980.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "États-Unis",
+      "levels": [
+        {
+          "continent": "Amériques",
+          "culture": "ameriques"
+        }
+      ]
+    },
+    {
       "id": "chute-mur-berlin-1989",
       "name": "Chute du mur de Berlin",
       "type": "Événement",
@@ -4433,6 +4505,42 @@
       "type": "Événement",
       "category": "Guerre",
       "description": "Quatre avions détournés par Al-Qaïda frappent le World Trade Center et le Pentagone : près de 3 000 morts, début de la « guerre contre le terrorisme ».",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "États-Unis",
+      "levels": [
+        {
+          "continent": "Amériques",
+          "culture": "ameriques"
+        }
+      ]
+    },
+    {
+      "id": "nobel-paix-carter-2002",
+      "name": "Prix Nobel de la paix pour Jimmy Carter",
+      "start": "2002-10-11",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Le Nobel récompense trente ans d'action humanitaire : médiation internationale (Corée du Nord), éradication de maladies (ver de Guinée), fondation du Carter Center pour la démocratie et les droits humains.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "États-Unis",
+      "levels": [
+        {
+          "continent": "Amériques",
+          "culture": "ameriques"
+        }
+      ]
+    },
+    {
+      "id": "mort-jimmy-carter-2024",
+      "name": "Mort de Jimmy Carter, doyen des présidents américains",
+      "start": "2024-12-29",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Mort à Plains à 100 ans, après une longue retraite engagée (Habitat for Humanity, Carter Center). Devenu le président américain le plus âgé de l'histoire, il laisse l'image d'un homme de paix et d'intégrité, réélu symboliquement par l'estime universelle.",
       "priority": 2,
       "fromVibe": true,
       "country": "États-Unis",
