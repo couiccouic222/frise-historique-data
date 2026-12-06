@@ -590,6 +590,42 @@
       ]
     },
     {
+      "id": "avenement-xerxes--486",
+      "name": "Avènement de Xerxès Ier, roi des rois de Perse",
+      "start": "-486",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Fils et successeur de Darius Ier, Xerxès monte sur le trône de l'Empire achéménide, le plus vaste empire du monde connu, de l'Égypte à l'Indus. Il règne jusqu'en 465 av. J.-C.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Empire perse",
+      "levels": [
+        {
+          "continent": "Asie",
+          "culture": "proche-orient"
+        }
+      ]
+    },
+    {
+      "id": "bataille-thermopyles--480",
+      "name": "Bataille des Thermopyles",
+      "start": "-480",
+      "end": null,
+      "type": "Événement",
+      "category": "Guerre",
+      "description": "Août 480 av. J.-C. : 300 Spartiates menés par Léonidas retiennent l'immense armée de Xerxès dans le défilé des Thermopyles, sacrifiant leur vie pour gagner du temps. Symbole de résistance héroïque, immortalisé par Hérodote.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "Grèce",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "mediterranee"
+        }
+      ]
+    },
+    {
       "id": "salamine--480",
       "name": "Bataille de Salamine",
       "type": "Événement",
@@ -602,6 +638,24 @@
         {
           "continent": "Europe",
           "culture": "mediterranee"
+        }
+      ]
+    },
+    {
+      "id": "mort-xerxes--465",
+      "name": "Mort de Xerxès Ier",
+      "start": "-465",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Xerxès est assassiné dans son palais de Persépolis par des gardes du corps, après l'échec de son expédition grecque (défaites des Thermopyles, de Salamine et de Platées). Son fils Artaxerxès Ier lui succède et poursuit la politique perse.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Empire perse",
+      "levels": [
+        {
+          "continent": "Asie",
+          "culture": "proche-orient"
         }
       ]
     },
