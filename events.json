@@ -1800,6 +1800,24 @@
       ]
     },
     {
+      "id": "edit-de-nantes-1598",
+      "name": "Édit de Nantes",
+      "start": "1598-04-13",
+      "end": null,
+      "type": "Événement",
+      "category": "Religion",
+      "description": "Promulgué par Henri IV, ancien protestant converti au catholicisme (« Paris vaut bien une messe »), l'édit accorde aux huguenots la liberté de culte, des places de sûreté et des droits politiques, mettant fin à près de quarante ans de guerres de Religion.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
       "id": "chute-bagdad-1258",
       "name": "Prise et sac de Bagdad par les Mongols",
       "type": "Événement",
@@ -1893,6 +1911,24 @@
         {
           "continent": "Moyen-Orient",
           "culture": "proche-orient"
+        }
+      ]
+    },
+    {
+      "id": "revocation-edit-nantes-1685",
+      "name": "Révocation de l'édit de Nantes (édit de Fontainebleau)",
+      "start": "1685-10-18",
+      "end": null,
+      "type": "Événement",
+      "category": "Religion",
+      "description": "Louis XIV, « roi très chrétien » voulant un royaume « une seule religion », signe l'édit de Fontainebleau qui interdit le protestantisme : 200 000 à 300 000 huguenots fuient la France, privant le royaume de leurs savoir-faire.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
         }
       ]
     },
