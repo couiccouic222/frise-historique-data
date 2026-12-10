@@ -2111,6 +2111,24 @@
       ]
     },
     {
+      "id": "naissance-catherine-medicis-1519",
+      "name": "Naissance de Catherine de Médicis",
+      "start": "1519-04-13",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Née à Florence, fille de Laurent II de Médicis, duc d'Urbino, elle épouse en 1533 le duc d'Orléans, futur Henri II, et devient reine de France. Femme de pouvoir, elle gouverne en réalité pendant les règnes de ses fils.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
       "id": "luther-95-theses-1517",
       "name": "Les 95 thèses de Luther, début de la Réforme",
       "type": "Événement",
@@ -2269,6 +2287,24 @@
       ]
     },
     {
+      "id": "naissance-marie-medicis-1573",
+      "name": "Naissance de Marie de Médicis",
+      "start": "1573-04-26",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Née à Florence, nièce de Catherine de Médicis, elle épouse en 1600 Henri IV, veuf de Marguerite de Valois, devenant ainsi la deuxième reine Médicis de France.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
       "id": "mort-jean-calvin-1564",
       "name": "Mort de Jean Calvin",
       "start": "1564-05-27",
@@ -2279,6 +2315,24 @@
       "priority": 2,
       "country": "Suisse",
       "fromVibe": true,
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "massacre-saint-barthelemy-1572",
+      "name": "Massacre de la Saint-Barthélemy",
+      "start": "1572-08-24",
+      "end": null,
+      "type": "Événement",
+      "category": "Religion",
+      "description": "À Paris puis en province, des milliers de protestants sont massacrés dans la nuit de la Saint-Barthélemy, sur ordre ou avec l'assentiment de Catherine de Médicis et de la cour, pendant les noces d'Henri de Navarre. Point culminant des guerres de Religion.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "France",
       "levels": [
         {
           "continent": "Europe",
@@ -2323,6 +2377,42 @@
       ]
     },
     {
+      "id": "mort-catherine-medicis-1589",
+      "name": "Mort de Catherine de Médicis",
+      "start": "1589-01-05",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "La reine mère meurt à Blois à 69 ans, quelques mois après l'assassinat de son fils Henri III. Henri IV de Navarre lui succède, mettant fin aux guerres de Religion par l'édit de Nantes (1598).",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "mariage-marie-medicis-henri-iv-1600",
+      "name": "Mariage de Marie de Médicis et d'Henri IV",
+      "start": "1600-10-05",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Henri IV épouse Marie de Médicis, qui lui donne six enfants dont le futur Louis XIII. Elle fait achever le palais du Luxembourg à Paris, sa résidence favorite.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
       "id": "shogunat-tokugawa-1603",
       "name": "Début du shogunat Tokugawa au Japon",
       "type": "Événement",
@@ -2335,6 +2425,42 @@
         {
           "continent": "Asie",
           "culture": "asie-est"
+        }
+      ]
+    },
+    {
+      "id": "regence-marie-medicis-1610",
+      "name": "Régence de Marie de Médicis",
+      "start": "1610-05-14",
+      "end": "1617-04-24",
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Après l'assassinat d'Henri IV par Ravaillac, Marie gouverne au nom de son fils Louis XIII, mineur. Elle convoque les états généraux de 1614, nomme Concini, mais est écartée par le coup de force de son fils en 1617.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "mort-marie-medicis-1642",
+      "name": "Mort de Marie de Médicis",
+      "start": "1642-07-03",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Exilée après sa disgrâce, Marie de Médicis meurt à Cologne à 69 ans. Mère de Louis XIII, elle reste une figure controversée de l'histoire de France, entre mécénat et intrigues.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
         }
       ]
     },
