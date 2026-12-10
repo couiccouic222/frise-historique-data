@@ -2197,6 +2197,24 @@
       ]
     },
     {
+      "id": "naissance-marie-stuart-1542",
+      "name": "Naissance de Marie Stuart, reine d'Écosse",
+      "start": "1542-12-08",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Née au palais de Linlithgow six jours après la mort de son père Jacques V, Marie Stuart devient reine d'Écosse à huit jours ; elle est élevée en France et épouse en 1558 le dauphin François, futur François II.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Écosse",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "iles-britanniques"
+        }
+      ]
+    },
+    {
       "id": "mort-francois-ier-1547",
       "name": "Mort de François Ier",
       "start": "1547-03-31",
@@ -2265,6 +2283,42 @@
         {
           "continent": "Europe",
           "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "abdication-marie-stuart-1567",
+      "name": "Abdication de Marie Stuart",
+      "start": "1567-07-24",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Après la mort suspecte de son second mari, Lord Darnley, et son remariage controversé avec le comte de Bothwell, la noblesse écossaise la force à abdiquer en faveur de son fils Jacques, âgé d'un an. Elle fuit en Angleterre en 1568.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Écosse",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "iles-britanniques"
+        }
+      ]
+    },
+    {
+      "id": "execution-marie-stuart-1587",
+      "name": "Exécution de Marie Stuart",
+      "start": "1587-02-08",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Retenue 19 ans par sa cousine Élisabeth Ière d'Angleterre, Marie Stuart est exécutée au château de Fotheringhay pour complot contre la reine. Martyre catholique, elle devient une figure tragique immortalisée par Schiller et Zweig.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "Angleterre",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "iles-britanniques"
         }
       ]
     },
