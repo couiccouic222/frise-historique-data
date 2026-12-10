@@ -1018,6 +1018,24 @@
       ]
     },
     {
+      "id": "naissance-hannibal--247",
+      "name": "Naissance d'Hannibal Barca à Carthage",
+      "start": "-247",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Né à Carthage, fils du général Hamilcar Barca qui le fait jurer « une haine éternelle à Rome ». Il devient l'un des plus grands stratèges de l'Antiquité, ennemi juré de la République romaine.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Carthage",
+      "levels": [
+        {
+          "continent": "Afrique",
+          "culture": "mediterranee"
+        }
+      ]
+    },
+    {
       "id": "eratosthene-terre--240",
       "name": "Ératosthène mesure la circonférence de la Terre",
       "start": "-240",
@@ -1065,6 +1083,24 @@
       "levels": [
         {
           "continent": "Europe",
+          "culture": "mediterranee"
+        }
+      ]
+    },
+    {
+      "id": "traversee-alpes-hannibal--218",
+      "name": "Hannibal traverse les Alpes",
+      "start": "-218",
+      "end": null,
+      "type": "Événement",
+      "category": "Guerre",
+      "description": "À la tête de son armée et de ses 37 éléphants de guerre, Hannibal franchit les Pyrénées puis les Alpes en plein hiver pour surprendre l'Italie par le nord, infligeant à Rome ses pires défaites, dont Cannes en 216 av. J.-C. (déjà dans la frise).",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "Carthage",
+      "levels": [
+        {
+          "continent": "Afrique",
           "culture": "mediterranee"
         }
       ]
@@ -1120,6 +1156,24 @@
         {
           "continent": "Afrique",
           "culture": "afrique"
+        }
+      ]
+    },
+    {
+      "id": "mort-hannibal--183",
+      "name": "Mort d'Hannibal",
+      "start": "-183",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Vaincu à Zama (202 av. J.-C.) par Scipion l'Africain, exilé, il se réfugie auprès des rois hellénistiques ; poursuivi par Rome, il se suicide au poison en Bithynie pour ne pas tomber aux mains de ses ennemis.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Carthage",
+      "levels": [
+        {
+          "continent": "Afrique",
+          "culture": "mediterranee"
         }
       ]
     },
