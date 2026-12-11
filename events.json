@@ -4465,6 +4465,24 @@
       ]
     },
     {
+      "id": "naissance-tito-1892",
+      "name": "Naissance de Josip Broz, dit Tito",
+      "start": "1892-05-07",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Né à Kumrovec en Croatie, dans une famille paysanne, Josip Broz devient ouvrier métallurgiste, syndicaliste puis révolutionnaire communiste. Il prend le pseudonyme de « Tito » pendant la guerre civile russe.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "Yougoslavie",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-est"
+        }
+      ]
+    },
+    {
       "id": "naissance-haile-selassie-1892",
       "name": "Naissance de Tafari Makonnen, futur Haïlé Sélassié Ier",
       "start": "1892-07-23",
@@ -4714,6 +4732,42 @@
       "fromVibe": true
     },
     {
+      "id": "rupture-tito-staline-1948",
+      "name": "Rupture entre Tito et Staline",
+      "start": "1948-06-28",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Staline exclut la Yougoslavie du Kominform : Tito a osé tenir tête au maître de l'URSS, affirmant une voie yougoslave autonome vers le socialisme (autogestion). La Yougoslavie devient le premier pays communiste à rompre avec Moscou.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "Yougoslavie",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-est"
+        }
+      ]
+    },
+    {
+      "id": "conference-bandoeng-1961",
+      "name": "Conférence de Bandung et mouvement des non-alignés",
+      "start": "1961-09-01",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "À la conférence de Belgrade (septembre 1961), Tito fonde avec Nehru et Nasser le Mouvement des non-alignés, troisième voie entre les blocs américain et soviétique pendant la guerre froide.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "Yougoslavie",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-est"
+        }
+      ]
+    },
+    {
       "id": "apollo-11-1969",
       "name": "Apollo 11 : l'homme marche sur la Lune",
       "type": "Découverte",
@@ -4804,6 +4858,24 @@
         {
           "continent": "Amériques",
           "culture": "ameriques"
+        }
+      ]
+    },
+    {
+      "id": "mort-tito-1980",
+      "name": "Mort du maréchal Tito",
+      "start": "1980-05-04",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Tito meurt à Ljubljana à 87 ans, après 35 ans de pouvoir. Figure tutélaire de la Yougoslavie multinationale, son décès ouvre une crise de succession que le pays ne surmontera pas : guerres des Balkans des années 1990.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Yougoslavie",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-est"
         }
       ]
     },
