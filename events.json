@@ -4053,6 +4053,24 @@
       ]
     },
     {
+      "id": "loi-falloux-1850",
+      "name": "Loi Falloux sur l'enseignement",
+      "start": "1850-03-15",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Sous la IIe République, le ministre Alfred de Falloux fait voter une loi qui libère l'enseignement secondaire : toute commune de plus de 800 habitants doit ouvrir une école de filles, et l'enseignement devient libre sous contrôle de l'Église et de l'État. Il favorisa l'essor des écoles catholiques.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
       "id": "coup-etat-1851",
       "name": "Coup d'État du 2 décembre",
       "start": "1851-12-02",
