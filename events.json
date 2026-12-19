@@ -2643,6 +2643,24 @@
       ]
     },
     {
+      "id": "naissance-marie-antoinette-1755",
+      "name": "Naissance de Marie-Antoinette d'Autriche",
+      "start": "1755-11-02",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Née à Vienne, quinzième enfant de l'impératrice Marie-Thérèse d'Autriche, l'archiduchesse Marie-Antoinette est promise dès l'enfance au dauphin de France pour sceller l'alliance entre les Habsbourg et les Bourbon.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "Autriche",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-centrale"
+        }
+      ]
+    },
+    {
       "id": "avenement-catherine-ii-1762",
       "name": "Catherine II impératrice de Russie",
       "start": "1762-07-09",
@@ -2669,6 +2687,24 @@
       "category": "Guerre",
       "description": "Première guerre mondiale, opposant la France et l'Autriche à la Prusse et à l'Angleterre, sur tous les continents. Le traité de Paris (1763) est un désastre : la France perd le Canada, la Louisiane et l'Inde au profit de la Grande-Bretagne.",
       "priority": 1,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "mariage-marie-antoinette-1770",
+      "name": "Mariage de Marie-Antoinette et du futur Louis XVI",
+      "start": "1770-05-16",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "À 14 ans, Marie-Antoinette épouse à Versailles le dauphin Louis-Auguste, futur Louis XVI. Devenue reine en 1774, elle incarnera les fastes de la cour et deviendra la cible privilégiée de la propagande révolutionnaire.",
+      "priority": 2,
       "fromVibe": true,
       "country": "France",
       "levels": [
