@@ -4501,6 +4501,28 @@
       ]
     },
     {
+      "id": "naissance-ataturk-1881",
+      "name": "Naissance de Mustafa Kemal, futur Atatürk",
+      "start": "1881",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Né à Salonique (alors dans l'Empire ottoman), Mustafa Kemal fait ses études militaires, sert à Gallipoli en 1915 et devient le héros de la guerre d'indépendance turque (1919-1923) contre les puissances victorieuses.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "Turquie",
+      "levels": [
+        {
+          "continent": "Asie",
+          "culture": "proche-orient"
+        },
+        {
+          "continent": "Europe",
+          "culture": "mediterranee"
+        }
+      ]
+    },
+    {
       "id": "naissance-franklin-roosevelt-1882",
       "name": "Naissance de Franklin D. Roosevelt",
       "start": "1882-01-30",
@@ -4664,6 +4686,50 @@
       ]
     },
     {
+      "id": "proclamation-republique-turquie-1923",
+      "name": "Proclamation de la République de Turquie",
+      "start": "1923-10-29",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Après le traité de Lausanne qui fixe les frontières de la Turquie moderne, Mustafa Kemal proclame la République et en devient le premier président. Il abolit le califat le 3 mars 1924 et lance une vague de réformes radicales : alphabétisation en alphabet latin, laïcisation, droits des femmes.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "Turquie",
+      "levels": [
+        {
+          "continent": "Asie",
+          "culture": "proche-orient"
+        },
+        {
+          "continent": "Europe",
+          "culture": "mediterranee"
+        }
+      ]
+    },
+    {
+      "id": "abolition-califat-1924",
+      "name": "Abolition du califat ottoman",
+      "start": "1924-03-03",
+      "end": null,
+      "type": "Événement",
+      "category": "Religion",
+      "description": "L'Assemblée nationale turque vote la suppression du califat, vieille de plus de quatre siècles, et l'expulsion de la dynastie ottomane. Atatürk sépare définitivement religion et État, fondation de la Turquie laïque.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Turquie",
+      "levels": [
+        {
+          "continent": "Asie",
+          "culture": "proche-orient"
+        },
+        {
+          "continent": "Europe",
+          "culture": "mediterranee"
+        }
+      ]
+    },
+    {
       "id": "krach-1929",
       "name": "Krach boursier de Wall Street",
       "type": "Événement",
@@ -4744,6 +4810,28 @@
       "priority": 2,
       "country": "Éthiopie",
       "fromVibe": true
+    },
+    {
+      "id": "mort-ataturk-1938",
+      "name": "Mort d'Atatürk",
+      "start": "1938-11-10",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Atatürk meurt au palais de Dolmabahçe à Istanbul à 57 ans. « Père des Turcs » (Atatürk), il a fondée une république laïque et moderne sur les ruines de l'Empire ottoman, et reste une figure tutélaire de la Turquie contemporaine.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "Turquie",
+      "levels": [
+        {
+          "continent": "Asie",
+          "culture": "proche-orient"
+        },
+        {
+          "continent": "Europe",
+          "culture": "mediterranee"
+        }
+      ]
     },
     {
       "id": "ww2-1939",
