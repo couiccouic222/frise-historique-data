@@ -4501,6 +4501,24 @@
       ]
     },
     {
+      "id": "naissance-franklin-roosevelt-1882",
+      "name": "Naissance de Franklin D. Roosevelt",
+      "start": "1882-01-30",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Né à Hyde Park (New York) dans une famille aisée, Franklin Delano Roosevelt fait des études de droit à Harvard, épouse Eleanor Roosevelt en 1905 et entre en politique comme sénateur de l'État de New York, puis secrétaire adjoint à la Marine.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "États-Unis",
+      "levels": [
+        {
+          "continent": "Amériques",
+          "culture": "ameriques"
+        }
+      ]
+    },
+    {
       "id": "charcot-chaire-neurologie-1882",
       "name": "Première chaire de clinique des maladies nerveuses",
       "start": "1882",
@@ -4686,6 +4704,24 @@
       "fromVibe": true
     },
     {
+      "id": "presidence-roosevelt-new-deal-1933",
+      "name": "Roosevelt président et lancement du New Deal",
+      "start": "1933-03-04",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Élu en 1932 face à la Grande Dépression, Roosevelt prend ses fonctions avec sa célèbre formule « la seule chose dont nous ayons à avoir peur, c'est la peur elle-même ». Il lance le New Deal : interventions massives de l'État pour relancer l'économie et protéger les plus fragiles.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "États-Unis",
+      "levels": [
+        {
+          "continent": "Amériques",
+          "culture": "ameriques"
+        }
+      ]
+    },
+    {
       "id": "invasion-italienne-ethiopie-1935",
       "name": "Invasion de l'Éthiopie par l'Italie fasciste",
       "start": "1935-10-03",
@@ -4749,6 +4785,24 @@
       "fromVibe": true
     },
     {
+      "id": "pearl-harbor-1941",
+      "name": "Attaque de Pearl Harbor",
+      "start": "1941-12-07",
+      "end": null,
+      "type": "Événement",
+      "category": "Guerre",
+      "description": "L'aviation japonaise attaque la base navale américaine de Pearl Harbor (Hawaï), faisant plus de 2 400 morts. Le lendemain, Roosevelt demande au Congrès la déclaration de guerre : les États-Unis entrent dans la Seconde Guerre mondiale.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "États-Unis",
+      "levels": [
+        {
+          "continent": "Amériques",
+          "culture": "ameriques"
+        }
+      ]
+    },
+    {
       "id": "antigone-anouilh-1944",
       "name": "Création d'Antigone de Jean Anouilh à Paris",
       "start": "1944-02-04",
@@ -4763,6 +4817,24 @@
         {
           "continent": "Europe",
           "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "mort-franklin-roosevelt-1945",
+      "name": "Mort de Franklin D. Roosevelt",
+      "start": "1945-04-12",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Roosevelt meurt d'une hémorragie cérébrale à Warm Springs (Géorgie), à 63 ans, quelques semaines avant la capitulation allemande. Élu quatre fois, il a gouverné les États-Unis pendant douze ans, de la Grande Dépression à la victoire dans la guerre.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "États-Unis",
+      "levels": [
+        {
+          "continent": "Amériques",
+          "culture": "ameriques"
         }
       ]
     },
