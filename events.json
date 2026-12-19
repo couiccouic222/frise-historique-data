@@ -1852,6 +1852,24 @@
       ]
     },
     {
+      "id": "naissance-godefroy-bouillon-1060",
+      "name": "Naissance de Godefroy de Bouillon",
+      "start": "1060",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Né vers 1060 en Basse-Lotharingie, Godefroy de Bouillon, duc de Basse-Lorraine, vend ses terres pour financer la première croisade. Chef incontesté des croisés, il devient le premier souverain latin de Jérusalem.",
+      "priority": 3,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
       "id": "hastings-1066",
       "name": "Bataille d'Hastings, conquête normande de l'Angleterre",
       "type": "Événement",
@@ -1869,6 +1887,42 @@
           "continent": "Europe",
           "culture": "iles-britanniques"
         },
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "prise-jerusalem-1099",
+      "name": "Prise de Jérusalem par les croisés",
+      "start": "1099-07-15",
+      "end": null,
+      "type": "Événement",
+      "category": "Guerre",
+      "description": "Après un siège de cinq semaines, Godefroy de Bouillon et les croisés prennent Jérusalem et massacrent une partie de la population musulmane et juive. Godefroy devient « avoué du Saint-Sépulcre », premier souverain du royaume franc de Jérusalem (il refuse le titre de roi).",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
+        {
+          "continent": "Europe",
+          "culture": "europe-ouest"
+        }
+      ]
+    },
+    {
+      "id": "mort-godefroy-bouillon-1100",
+      "name": "Mort de Godefroy de Bouillon",
+      "start": "1100-07-18",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Godefroy meurt à Jérusalem un an après la prise de la ville ; son frère Baudouin de Boulogne lui succède comme premier roi de Jérusalem.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "France",
+      "levels": [
         {
           "continent": "Europe",
           "culture": "europe-ouest"
