@@ -4661,6 +4661,42 @@
       ]
     },
     {
+      "id": "avenement-puyi-1908",
+      "name": "Avènement de Puyi, dernier empereur de Chine",
+      "start": "1908-12-02",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "À deux ans, Puyi monte sur le trône de la dynastie Qing (ère Xuantong) à la mort de l'impératrice douairière Cixi. Dernier empereur de Chine, il abdique en 1912 sous la pression de la révolution républicaine de Sun Yat-sen.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "Chine",
+      "levels": [
+        {
+          "continent": "Asie",
+          "culture": "asie-est"
+        }
+      ]
+    },
+    {
+      "id": "abdication-puyi-1912",
+      "name": "Abdication de Puyi, fin de l'Empire chinois",
+      "start": "1912-02-12",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Sous la pression de la révolution de 1911, le jeune empereur abdique : la République de Chine est proclamée, mettant fin à plus de deux millénaires de monarchie impériale. Puyi reste dans la Cité interdite jusqu'en 1924.",
+      "priority": 1,
+      "fromVibe": true,
+      "country": "Chine",
+      "levels": [
+        {
+          "continent": "Asie",
+          "culture": "asie-est"
+        }
+      ]
+    },
+    {
       "id": "ww1-1914",
       "name": "Début de la Première Guerre mondiale",
       "type": "Période",
@@ -4768,6 +4804,24 @@
       "priority": 3,
       "country": "Éthiopie",
       "fromVibe": true
+    },
+    {
+      "id": "mandchoukouo-puyi-1932",
+      "name": "Puyi empereur du Mandchoukouo",
+      "start": "1932",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Installé par le Japon dans le Mandchoukouo (Mandchourie), État fantoche créé après l'invasion de 1931, Puyi devient empereur en 1934. Sa vie d'otage des Japonais inspire le film « Le Dernier Empereur » de Bernardo Bertolucci.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Chine",
+      "levels": [
+        {
+          "continent": "Asie",
+          "culture": "asie-est"
+        }
+      ]
     },
     {
       "id": "presidence-roosevelt-new-deal-1933",
@@ -4996,6 +5050,24 @@
         {
           "continent": "Europe",
           "culture": "europe-est"
+        }
+      ]
+    },
+    {
+      "id": "mort-puyi-1967",
+      "name": "Mort de Puyi",
+      "start": "1967-10-17",
+      "end": null,
+      "type": "Événement",
+      "category": "Politique",
+      "description": "Capturé par les Soviétiques en 1945 puis détenu par la Chine communiste, Puyi est libéré en 1959 et « rééduqué » ; il devient jardinier à Pékin et écrit son autobiographie. Il meurt à 61 ans, dernier empereur d'une lignée millénaire.",
+      "priority": 2,
+      "fromVibe": true,
+      "country": "Chine",
+      "levels": [
+        {
+          "continent": "Asie",
+          "culture": "asie-est"
         }
       ]
     },
